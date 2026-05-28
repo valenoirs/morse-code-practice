@@ -1,0 +1,106 @@
+[
+  {
+    "alphabet": "A",
+    "code": ".-"
+  },
+  {
+    "alphabet": "B",
+    "code": "-..."
+  },
+  {
+    "alphabet": "C",
+    "code": "-.-."
+  },
+  {
+    "alphabet": "D",
+    "code": "-.."
+  },
+  {
+    "alphabet": "E",
+    "code": "."
+  },
+  {
+    "alphabet": "F",
+    "code": "..-."
+  },
+  {
+    "alphabet": "G",
+    "code": "--."
+  },
+  {
+    "alphabet": "H",
+    "code": "...."
+  },
+  {
+    "alphabet": "I",
+    "code": ".."
+  },
+  {
+    "alphabet": "J",
+    "code": ".---"
+  },
+  {
+    "alphabet": "K",
+    "code": "-.-"
+  },
+  {
+    "alphabet": "L",
+    "code": ".-.."
+  },
+  {
+    "alphabet": "M",
+    "code": "--"
+  },
+  {
+    "alphabet": "N",
+    "code": "-."
+  },
+  {
+    "alphabet": "O",
+    "code": "---"
+  },
+  {
+    "alphabet": "P",
+    "code": ".--."
+  },
+  {
+    "alphabet": "Q",
+    "code": "--.-"
+  },
+  {
+    "alphabet": "R",
+    "code": ".-."
+  },
+  {
+    "alphabet": "S",
+    "code": "..."
+  },
+  {
+    "alphabet": "T",
+    "code": "-"
+  },
+  {
+    "alphabet": "U",
+    "code": "..-"
+  },
+  {
+    "alphabet": "V",
+    "code": "...-"
+  },
+  {
+    "alphabet": "W",
+    "code": ".--"
+  },
+  {
+    "alphabet": "X",
+    "code": "-..-"
+  },
+  {
+    "alphabet": "Y",
+    "code": "-.--"
+  },
+  {
+    "alphabet": "Z",
+    "code": "--.."
+  }
+]
